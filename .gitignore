@@ -1,0 +1,3 @@
+*.cjs
+/coordinator-state.md
+shots.json
